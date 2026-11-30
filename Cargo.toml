@@ -7,7 +7,6 @@ rust-version = "1.56"
 description = "Simple command-line parser through a declarative macro."
 documentation = "https://docs.rs/argwerk"
 readme = "README.md"
-homepage = "https://github.com/udoprog/argwerk"
 repository = "https://github.com/udoprog/argwerk"
 license = "MIT OR Apache-2.0"
 keywords = ["arg", "argument", "cli", "parse", "parser"]
